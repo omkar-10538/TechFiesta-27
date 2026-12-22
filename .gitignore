@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Python virtual environments and caches
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend / build outputs
+node_modules/
+dist/
+build/
+
+# Accidental local database artifacts (ScamShield is stateless / zero-DB)
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Optional Phase 3 secondary QR decoding fallback only.
+# Core QR decoding uses zxing-cpp + Pillow without OpenCV or NumPy.
+# Install this file only if you opt into the secondary fallback decoder.
+opencv-python-headless>=4.12
